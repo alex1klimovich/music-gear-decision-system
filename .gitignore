@@ -1,0 +1,38 @@
+# Secrets
+.env
+
+# Database
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Scratch / logs
+scratch_output*.json
+*.log
+
+# Generated scans and private local configuration
+*_deals*.json
+*_diagnostics*.json
+discovered_deals.json
+focused_deals.json
+fresh_*.json
+juno_*.json
+local_*.json
+scan_diagnostics.json
+web_sources.json
+skills.json
+.claude/

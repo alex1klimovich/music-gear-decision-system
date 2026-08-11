@@ -1,0 +1,29 @@
+{
+  "sources": [
+    {
+      "name": "example-jsonld-marketplace",
+      "enabled": false,
+      "search_url": "https://example.com/search?q={query}",
+      "allowed_domains": ["example.com"],
+      "format": "jsonld",
+      "condition": "used",
+      "seller_country": "US",
+      "min_interval_sec": 2.0
+    },
+    {
+      "name": "example-css-marketplace",
+      "enabled": false,
+      "search_url": "https://example.org/used?query={query}",
+      "allowed_domains": ["example.org"],
+      "format": "html",
+      "targets": ["synth", "pedal", "interface"],
+      "selectors": {
+        "container": ".product-card",
+        "title": ".product-title",
+        "url": "a.product-link",
+        "price": ".price",
+        "description": ".condition-notes"
+      }
+    }
+  ]
+}

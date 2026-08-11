@@ -1,0 +1,15 @@
+{
+  "listings": [
+    {
+      "marketplace": "facebook",
+      "target": "Audient iD22",
+      "title": "Audient iD22 audio interface - does not power on",
+      "description": "The interface does not power on with a known-good adapter.",
+      "condition": "non-functioning",
+      "price": 100,
+      "shipping": 0,
+      "seller_country": "US",
+      "url": "https://www.facebook.com/marketplace/item/example"
+    }
+  ]
+}
